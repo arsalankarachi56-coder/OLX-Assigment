@@ -1,0 +1,310 @@
+body{
+    margin: 0px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    background-color: #EBF1FF;
+    
+}
+.logo{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.logo, button{
+    margin: 0px 20px;
+}
+header button{
+    padding: 10px;
+    font-weight: bolder;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+ .inputs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 120px;
+    background-color:#EBF1FF ;
+  
+    
+}
+.inputs input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 120px;
+    background-color:#EBF1FF ;
+    border: 2px solid black;
+    font-size: 21px;
+   
+}
+.logo{
+     display: flex;
+    justify-content: center;
+    align-items: end;
+    text-align: center;
+    color: black
+}
+.search{
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    height: 54px;
+    width: 55px;
+    background-color: brown;
+    border-radius: 0px;
+}
+.search svg{
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+
+}
+.logo a{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo,.image,.Homepng{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+.tags ul{
+    display: flex;
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: center;
+     list-style-type: none;
+    color: black;
+}
+.tags a{
+    list-style-type: none;
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    
+}
+.add img{
+    margin: 20px 30px;
+}
+.images{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+}
+.par{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.images img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.images p{
+    text-align: center;
+}
+.images a{
+
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.images a,p{
+    margin: 0px;
+}
+.type1{
+    margin: 30px;
+    display: block;
+
+}
+.h1{
+    display: flex;
+    ;
+    margin-top: 120px;
+}
+.svg2{
+    position: absolute;
+    right: 20px;
+    margin-top: 150px;
+    height: 40px;
+    width: 40px;
+     background-color: white;
+    border: 1px solid black;
+    border-radius: 50%;
+
+}
+svg2 svg{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 50%;;
+}
+
+.svg2 a{
+    text-decoration: none;
+    color: black;
+}
+.vid2{
+  
+    width: 200px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    display: inline-block;
+    margin: 20px 30px;
+    
+
+  
+    
+    
+}
+
+.ads{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+
+    
+}
+.cars{
+    border: 2px solid rgba(0, 0, 0, 0.589);
+    padding: 10px;
+    display: inline-block;
+    height: 350px;
+    width: 280px;
+    padding: 0px;
+    margin: 20px;
+
+}
+
+.bike{
+    border: 2px solid rgba(0, 0, 0, 0.589);
+    padding: 10px;
+    display: inline-block;
+    height: 350px;
+    width: 280px;
+    padding: 0px;
+    margin: 20px
+
+}
+.bike span, .bike p{
+    margin: 5px;
+}
+.house{
+    border: 2px solid rgba(0, 0, 0, 0.589);
+    padding: 10px;
+    display: inline-block;
+    height: 350px;
+    width: 280px;
+    padding: 0px;
+    margin: 20px;
+
+}
+.house h3,.house p{
+    padding: 5px;
+}
+.video{
+     border: 2px solid rgba(0, 0, 0, 0.589);
+    padding: 10px;
+    display: inline-block;
+    height: 355px;
+    width: 280px;
+    padding: 0px;
+    margin: 20px;
+}
+.house h3, .house p{
+    margin: 5px;;
+}
+.heading svg{
+    height: 15px;
+    width: 15px;
+   display: inline-block;
+}
+.last{
+    display: inline-block;
+    justify-content: space-between;
+    align-items: center;
+  
+
+}
+
+.second img{
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+.last{
+    display: inline-block;
+    justify-content: space-between;
+}
+.third{
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+}
+.third img{
+    
+    flex: row;
+    justify-content: center;
+    align-items: center;
+}
+footer{
+    background-color: #F2F4F5;
+    display: flex;
+    justify-content: space-between;
+
+
+}
+.fit{
+    height: 300px;
+    width: 300px;
+    display: inline-block;
+    justify-content: center;
+    align-items: flex-start;
+}
+.fit ul{
+    list-style-type: none;
+    
+
+}
+.fit a{
+    text-decoration: none;
+    color: black;
+}
+.icons a{
+    text-decoration: none;
+    color: black;
+    margin: 0px 6px;
+   
+}
+.least{
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: 0px;
+}
+
